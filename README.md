@@ -11,7 +11,7 @@ I'm the Mobile Tech Lead at Mountain Agency, where I lead the Flutter work and r
 | App | What it is | Status |
 |---|---|---|
 | **Ala El-Sarea** | Car rental and ride-sharing for Arabic-speaking markets. One Flutter codebase for 3 roles (client, renter, driver). I led mobile development at Mountain Agency. | Live on [Google Play](https://play.google.com/store/apps/details?id=com.alaaelsare3.app) and the [App Store](https://apps.apple.com/us/app/3ala-el-sare3/id6758057778) |
-| **Maqam** | Commerce app for electrical tools with a QR loyalty program (points, ranks, wallet) and Kashier checkout. Freelance. | Closed testing on Google Play · [Website](https://www.maqam-eg.com/about) |
+| **Maqam** | Commerce app for electrical tools with a QR loyalty program (points, ranks, wallet) and Kashier checkout. Freelance. | Live on [Google Play](https://play.google.com/store/apps/details?id=maqam.egypt) · [Website](https://www.maqam-eg.com/about) |
 
 Both are client work in private repos.
 
